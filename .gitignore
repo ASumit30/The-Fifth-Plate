@@ -155,3 +155,15 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Local-only confidential founder materials (not an access control)
+/.private/
+/founders-only/
+/docs/private/
+*.private.md
+*.private.txt
+*.private.json
+
+# Local operating system files
+.DS_Store
+Thumbs.db
