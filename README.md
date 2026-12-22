@@ -51,7 +51,7 @@ The final rendering stack, hardware requirements and release scope remain subjec
 ## Founders
 
 - **A Sumit Ranjan** — Co-founder ([GitHub](https://github.com/ASumit30))
-- **Priyanshu Das** — Co-founder  ([GitHub](https://github.com/dashpriyanshu2008-dev))
+- **Priyanshu Sanjeeb Das** — Co-founder  ([GitHub](https://github.com/dashpriyanshu2008-dev))
 
 ## Collaboration
 
